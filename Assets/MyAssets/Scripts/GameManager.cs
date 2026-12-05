@@ -9,6 +9,7 @@ namespace NextLevelGames
 {
     public class GameManager : MonoBehaviour
     {
+        private const string AutoStartNextLevelKey = "AutoStartNextLevel";
         [SerializeField] private GameObject retryPanel, winPanel, startPanel, commingSoonPanel, spinWheelPanel, settingPanel;
         private bool isWin, isRetry;
         private int levelNo;
@@ -27,6 +28,12 @@ namespace NextLevelGames
             UpdateLevelUI();
 
             FindFirstObjectByType<LevelGenerator>().GenerateLevel(levelNo);
+
+            if (SecurePlayerPrefs.GetInt(AutoStartNextLevelKey, 0) == 1)
+            {
+                SecurePlayerPrefs.SetInt(AutoStartNextLevelKey, 0);
+                BeginGame();
+            }
         }
 
         private void UpdateLevelUI()
@@ -102,15 +109,26 @@ namespace NextLevelGames
         {
             PlayClickSound();
             AdsManager.Instance.ShowInterstitialAd();
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            SecurePlayerPrefs.SetInt(AutoStartNextLevelKey, 1);
+            SceneManager.LoadScene("Game");
         }
 
         public void StartGame()
         {
             PlayClickSound();
+            BeginGame();
+        }
+
+        private void BeginGame()
+        {
             isGamePlaying = true;
-            FindFirstObjectByType<CannonShooter>().enabled = true;
-            startPanel.SetActive(false);
+
+            CannonShooter shooter = FindFirstObjectByType<CannonShooter>();
+            if (shooter != null)
+                shooter.enabled = true;
+
+            if (startPanel != null)
+                startPanel.SetActive(false);
         }
 
         public void Win()
@@ -130,22 +148,22 @@ namespace NextLevelGames
             if (levelNo < 1000)
             {
                 winPanel.SetActive(true);
-                winPanel.transform.DOScale(new Vector3(1, 1, 1), .5f);
             }
             else
             {
                 commingSoonPanel.SetActive(true);
-                commingSoonPanel.transform.DOScale(new Vector3(1, 1, 1), .5f);
+               // commingSoonPanel.transform.DOScale(new Vector3(1, 1, 1), .5f);
             }
         }
 
         public void Next()
         {
             PlayClickSound();
-            AdsManager.Instance.ShowInterstitialAd();
+            //AdsManager.Instance.ShowInterstitialAd();
 
             SecurePlayerPrefs.SetInt("Level", levelNo + 1);
-            SceneManager.LoadScene(0);
+            SecurePlayerPrefs.SetInt(AutoStartNextLevelKey, 1);
+            SceneManager.LoadScene("Game");
         }
 
         public void ResetGame()

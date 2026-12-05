@@ -172,7 +172,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1080, y: 1920}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
@@ -340,10 +340,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1801561332}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: -0.00570446426, y: 0}
+  m_AnchorMax: {x: 0.00570446426, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 10, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &804620375
 MonoBehaviour:
@@ -414,10 +414,10 @@ RectTransform:
   - {fileID: 1162016774}
   m_Father: {fileID: 2113575740}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMin: {x: 0.0110248715, y: 0}
+  m_AnchorMax: {x: 0.988975128, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: -20, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &912422480
 GameObject:
@@ -543,10 +543,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2113575740}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.25}
-  m_AnchorMax: {x: 0, y: 0.25}
-  m_AnchoredPosition: {x: 453.5, y: 35.75}
-  m_SizeDelta: {x: 907, y: 143}
+  m_AnchorMin: {x: 0, y: -1.67832179E-08}
+  m_AnchorMax: {x: 0.999955848, y: 1.00000005}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &959572812
 MonoBehaviour:
@@ -618,10 +618,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 873332784}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: -0.0112734482, y: 0}
+  m_AnchorMax: {x: 0.0112734482, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 20, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1162016775
 MonoBehaviour:
@@ -693,9 +693,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 265908517}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.44627085}
-  m_AnchorMax: {x: 1, y: 0.808}
-  m_AnchoredPosition: {x: -0.000061035156, y: 10}
+  m_AnchorMin: {x: -5.65140333E-08, y: 0.451479183}
+  m_AnchorMax: {x: 0.999999943, y: 0.813208333}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1592847815
@@ -767,10 +767,10 @@ RectTransform:
   - {fileID: 804620374}
   m_Father: {fileID: 2113575740}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.09341431, y: 7.872299}
-  m_SizeDelta: {x: 876.5065, y: 105.7446}
+  m_AnchorMin: {x: 0.0169344101, y: 0.185314657}
+  m_AnchorMax: {x: 0.983271566, y: 0.924787434}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1885149540
 GameObject:
@@ -804,10 +804,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2113575740}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -7.4719, y: 7.8722}
-  m_SizeDelta: {x: 174.9438, y: 105.74}
+  m_AnchorMin: {x: 0.39532568, y: 0.185330049}
+  m_AnchorMax: {x: 0.588198972, y: 0.924770658}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1885149542
 MonoBehaviour:
@@ -886,10 +886,10 @@ RectTransform:
   - {fileID: 1885149541}
   m_Father: {fileID: 265908517}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.08062963, y: 0.089562505}
-  m_AnchorMax: {x: 0.9195556, y: 0.163}
-  m_AnchoredPosition: {x: 0, y: 1.5}
-  m_SizeDelta: {x: 1, y: 2}
+  m_AnchorMin: {x: 0.080166667, y: 0.0898229217}
+  m_AnchorMax: {x: 0.920018563, y: 0.164302083}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2113575741
 MonoBehaviour:

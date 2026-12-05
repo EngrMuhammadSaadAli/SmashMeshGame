@@ -16,69 +16,69 @@ namespace NextLevelGames
 
         private void Awake()
         {
-            if (Instance != null)
-                Destroy(gameObject);
-            else
-                Instance = this;
+            //if (Instance != null)
+            //    Destroy(gameObject);
+            //else
+            //    Instance = this;
 
-            DontDestroyOnLoad(gameObject);
+            //DontDestroyOnLoad(gameObject);
         }
 
         private void Start()
         {
-            unityAdsManager = GetComponent<UnityAdsManager>();
-            admobAdsManager = GetComponent<AdmobAdsManager>();
+            //unityAdsManager = GetComponent<UnityAdsManager>();
+            //admobAdsManager = GetComponent<AdmobAdsManager>();
         }
 
         private void Update()
         {
-            if (Input.GetKeyDown(KeyCode.B))
-            {
-                ShowBannerAd();
-            }
+            //if (Input.GetKeyDown(KeyCode.B))
+            //{
+            //    ShowBannerAd();
+            //}
 
-            if (Input.GetKeyDown(KeyCode.I))
-            {
-                ShowInterstitialAd();
-            }
+            //if (Input.GetKeyDown(KeyCode.I))
+            //{
+            //    ShowInterstitialAd();
+            //}
 
-            if (Input.GetKeyDown(KeyCode.E))
-            {
-                ShowRewardedAd();
-            }
+            //if (Input.GetKeyDown(KeyCode.E))
+            //{
+            //    ShowRewardedAd();
+            //}
         }
 
         public void ShowBannerAd()
         {
-            if (!enableAds)
-                return;
+            //if (!enableAds)
+            //    return;
 
-            if (usingUnityAds)
-                unityAdsManager.ShowBannerAd();
-            else if (usingAdmobAds)
-                admobAdsManager.ShowBannerAd();
+            //if (usingUnityAds)
+            //    unityAdsManager.ShowBannerAd();
+            //else if (usingAdmobAds)
+            //    admobAdsManager.ShowBannerAd();
         }
 
         public void ShowInterstitialAd()
         {
-            if (!enableAds)
-                return;
+            //if (!enableAds)
+            //    return;
 
-            if (usingUnityAds)
-                unityAdsManager.ShowInterstitialAd();
-            else if (usingAdmobAds)
-                admobAdsManager.ShowInterstitialAd();
+            //if (usingUnityAds)
+            //    unityAdsManager.ShowInterstitialAd();
+            //else if (usingAdmobAds)
+            //    admobAdsManager.ShowInterstitialAd();
         }
 
         public void ShowRewardedAd()
         {
-            if (!enableAds)
-                return;
+            //if (!enableAds)
+            //    return;
 
-            if (usingUnityAds)
-                unityAdsManager.ShowRewardedAd();
-            else if (usingAdmobAds)
-                admobAdsManager.ShowRewardedAd();
+            //if (usingUnityAds)
+            //    unityAdsManager.ShowRewardedAd();
+            //else if (usingAdmobAds)
+            //    admobAdsManager.ShowRewardedAd();
         }
 
         public void GiveReward()
